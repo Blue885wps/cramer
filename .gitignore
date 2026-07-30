@@ -1,0 +1,14 @@
+# Archivos compilados de Java (.class)
+*.class
+
+# Empaquetados ejecutables
+*.jar
+*.war
+
+# Carpetas de configuración e historia de VS Code
+.vscode/
+*.log
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
